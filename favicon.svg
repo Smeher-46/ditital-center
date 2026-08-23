@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <defs>
+    <linearGradient id="ring" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#0b1730"/>
+    </linearGradient>
+    <linearGradient id="swoosh" x1="10" y1="30" x2="32" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6c453"/>
+      <stop offset="1" stop-color="#e8a93c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="20" cy="20" r="19" fill="url(#ring)"/>
+  <circle cx="20" cy="20" r="19" stroke="#f6c453" stroke-opacity="0.35" stroke-width="1"/>
+  <path d="M13 12.5C13 11.67 13.67 11 14.5 11H27C27.83 11 28.5 11.67 28.5 12.5C28.5 13.33 27.83 14 27 14H16V18.5H25C25.83 18.5 26.5 19.17 26.5 20C26.5 20.83 25.83 21.5 25 21.5H16V26H27C27.83 26 28.5 26.67 28.5 27.5C28.5 28.33 27.83 29 27 29H14.5C13.67 29 13 28.33 13 27.5V12.5Z" fill="white"/>
+  <path d="M11 30.5C15 33.5 25 33.5 30 27.5" stroke="url(#swoosh)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+</svg>
